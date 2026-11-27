@@ -1,0 +1,68 @@
+category,skill
+programming_languages,python
+programming_languages,java
+programming_languages,c++
+programming_languages,c#
+programming_languages,javascript
+programming_languages,typescript
+programming_languages,c
+programming_languages,r
+programming_languages,php
+programming_languages,go
+programming_languages,ruby
+programming_languages,sql
+data_analysis,pandas
+data_analysis,numpy
+data_analysis,excel
+data_analysis,power bi
+data_analysis,tableau
+data_analysis,data analysis
+data_analysis,data visualization
+data_analysis,statistics
+data_analysis,matplotlib
+data_analysis,seaborn
+data_analysis,data cleaning
+machine_learning,machine learning
+machine_learning,deep learning
+machine_learning,scikit-learn
+machine_learning,tensorflow
+machine_learning,pytorch
+machine_learning,nlp
+machine_learning,computer vision
+machine_learning,opencv
+machine_learning,cnn
+machine_learning,yolo
+machine_learning,neural networks
+machine_learning,supervised learning
+machine_learning,unsupervised learning
+web_and_backend,html
+web_and_backend,css
+web_and_backend,react
+web_and_backend,node.js
+web_and_backend,fastapi
+web_and_backend,django
+web_and_backend,flask
+web_and_backend,rest api
+web_and_backend,streamlit
+web_and_backend,api development
+tools_and_cloud,git
+tools_and_cloud,github
+tools_and_cloud,docker
+tools_and_cloud,aws
+tools_and_cloud,azure
+tools_and_cloud,linux
+tools_and_cloud,mysql
+tools_and_cloud,mongodb
+tools_and_cloud,postgresql
+tools_and_cloud,kubernetes
+ai_and_llm,llm
+ai_and_llm,rag
+ai_and_llm,generative ai
+ai_and_llm,transformers
+ai_and_llm,hugging face
+ai_and_llm,langchain
+ai_and_llm,api
+ai_and_llm,prompt engineering
+ai_and_llm,vector database
+ai_and_llm,faiss
+ai_and_llm,embeddings

@@ -1,0 +1,16 @@
+Test_ID,Test_Case,Input,Expected_Result,Status
+TC01,Valid PDF upload,Sample PDF resume,Resume text extracted,PASS
+TC02,Valid DOCX upload,Sample DOCX resume,Resume text extracted,PASS
+TC03,Invalid file format,TXT file,File rejected,PASS
+TC04,Empty resume,Empty PDF or DOCX,No readable text warning,PASS
+TC05,Text cleaning,Uppercase and extra spaces,Normalized text returned,PASS
+TC06,Skill extraction,Resume containing Python and OpenCV,Skills identified,PASS
+TC07,No recognized skills,Resume without dictionary skills,No skills warning,PASS
+TC08,Job matching,Resume with Python and SQL,Job match scores calculated,PASS
+TC09,Top recommendations,Valid matching results,Top three roles displayed,PASS
+TC10,Missing skills,Resume missing required skills,Missing skills identified,PASS
+TC11,Learning roadmap,Missing skills list,Learning recommendations generated,PASS
+TC12,Empty resume validation,Empty input to matcher,ValueError raised,PASS
+TC13,JSON report generation,Completed resume analysis,Valid JSON report generated,PASS
+TC14,Large file validation,Resume above 5 MB,Upload rejected,PASS
+TC15,Multiple job roles,Resume with technical skills,Five job roles analyzed,PASS

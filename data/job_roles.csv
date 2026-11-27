@@ -1,0 +1,7 @@
+
+job_role,required_skills
+Data Analyst,"python;sql;excel;pandas;power bi"
+Machine Learning Engineer,"python;machine learning;scikit-learn;fastapi;docker"
+AI Engineer,"python;deep learning;llm;rag;api"
+NLP Engineer,"python;nlp;transformers;hugging face"
+Computer Vision Engineer,"python;opencv;cnn;yolo"

@@ -1,0 +1,32 @@
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Environment variables and secrets
+.env
+.env.*
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Temporary resume files
+temp_resume.pdf
+temp_resume.docx
+
+# Large test file
+sample_resumes/large_resume.pdf
+
+# Private analysis reports
+reports/*.json
+
+# IDE files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
